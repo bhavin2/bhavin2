@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1006" viewBox="0 0 960 1006" role="img" aria-label="Bhavin Shah: career timeline">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1002" viewBox="0 0 960 1002" role="img" aria-label="Bhavin Shah: career timeline">
 <title>Bhavin Shah: career timeline</title>
 <style>
 /* Elements start hidden and animate in, so reduced motion must jump to the end state. */
 text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
 .fade { opacity: 0; animation: fade .8s ease-out .2s forwards; }
-.track { stroke-dasharray: 804; stroke-dashoffset: 804; animation: draw 3.05s ease-in-out .3s forwards; }
+.track { stroke-dasharray: 826; stroke-dashoffset: 826; animation: draw 3.05s ease-in-out .3s forwards; }
 .m { opacity: 0; animation: pop .5s ease-out forwards; }
 @keyframes draw { to { stroke-dashoffset: 0; } }
 @keyframes fade { to { opacity: 1; } }
@@ -14,70 +14,69 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 }
 </style>
 <text x="0" y="76" font-size="46" font-weight="800" fill="#1f2328">Bhavin Shah</text>
-<text class="fade" x="0" y="112" font-size="19" fill="#59636e">IoT, cloud, and AI systems engineer building connected appliances and enterprise</text>
-<text class="fade" x="0" y="138" font-size="19" fill="#59636e">platforms.</text>
-<line class="track" x1="150" y1="194" x2="150" y2="998" stroke="#bf8700" stroke-width="3" stroke-linecap="round"/>
+<text class="fade" x="0" y="112" font-size="19" fill="#59636e">Smart appliances, IoT platforms, and enterprise AI on Azure and AWS.</text>
+<line class="track" x1="150" y1="168" x2="150" y2="994" stroke="#bf8700" stroke-width="3" stroke-linecap="round"/>
 <g class="m" style="animation-delay:0.40s">
-<text x="124" y="224" text-anchor="end" font-size="20" font-weight="800" fill="#bf8700">2021</text>
-<circle cx="150" cy="218" r="10" fill="#bf8700" stroke="#bf8700" stroke-width="3"/>
-<rect x="186" y="194" width="766" height="118" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
-<text x="206" y="224" font-size="17" font-weight="700" fill="#1f2328">Senior Embedded Engineer</text>
-<text x="932" y="224" text-anchor="end" font-size="13" fill="#59636e">Mar 2021 – Present</text>
-<text x="206" y="248" font-size="15" font-weight="600" fill="#bf8700">Einfochips (Whirlpool Corporation)</text>
-<text x="206" y="274" font-size="15" fill="#1f2328">Agentic AI log analysis and root-cause diagnosis for smart appliances using LLMs and</text><text x="206" y="296" font-size="15" fill="#1f2328">RAG</text>
+<text x="124" y="198" text-anchor="end" font-size="20" font-weight="800" fill="#bf8700">2021</text>
+<circle cx="150" cy="192" r="10" fill="#bf8700" stroke="#bf8700" stroke-width="3"/>
+<rect x="186" y="168" width="766" height="96" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="206" y="198" font-size="17" font-weight="700" fill="#1f2328">Senior Embedded Engineer</text>
+<text x="932" y="198" text-anchor="end" font-size="13" fill="#59636e">Mar 2021 – Present</text>
+<text x="206" y="222" font-size="15" font-weight="600" fill="#bf8700">Einfochips (Whirlpool Corporation)</text>
+<text x="206" y="248" font-size="15" fill="#1f2328">Agentic AI log analysis and root-cause diagnosis for connected appliances</text>
 </g>
 <g class="m" style="animation-delay:0.75s">
-<text x="124" y="364" text-anchor="end" font-size="20" font-weight="800" fill="#59636e">2024</text>
-<circle cx="150" cy="358" r="7" fill="#ffffff" stroke="#bf8700" stroke-width="3"/>
-<rect x="186" y="334" width="766" height="96" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
-<text x="206" y="364" font-size="17" font-weight="700" fill="#1f2328">Senior Engineer</text>
-<text x="932" y="364" text-anchor="end" font-size="13" fill="#59636e">Jul 2024 – Dec 2024</text>
-<text x="206" y="388" font-size="15" font-weight="600" fill="#bf8700">Einfochips (Arrow Electronics)</text>
-<text x="206" y="414" font-size="15" fill="#1f2328">ArrowGPT: enterprise generative AI serving 20K daily users with 35% performance gain</text>
+<text x="124" y="316" text-anchor="end" font-size="20" font-weight="800" fill="#59636e">2024</text>
+<circle cx="150" cy="310" r="7" fill="#ffffff" stroke="#bf8700" stroke-width="3"/>
+<rect x="186" y="286" width="766" height="96" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="206" y="316" font-size="17" font-weight="700" fill="#1f2328">Senior Engineer</text>
+<text x="932" y="316" text-anchor="end" font-size="13" fill="#59636e">Jul 2024 – Dec 2024</text>
+<text x="206" y="340" font-size="15" font-weight="600" fill="#bf8700">Einfochips (Arrow Electronics)</text>
+<text x="206" y="366" font-size="15" fill="#1f2328">ArrowGPT: RAG-powered enterprise AI serving 20K daily users with 35% faster responses</text>
 </g>
 <g class="m" style="animation-delay:1.10s">
-<text x="124" y="482" text-anchor="end" font-size="20" font-weight="800" fill="#59636e">2019</text>
-<circle cx="150" cy="476" r="7" fill="#ffffff" stroke="#bf8700" stroke-width="3"/>
-<rect x="186" y="452" width="766" height="96" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
-<text x="206" y="482" font-size="17" font-weight="700" fill="#1f2328">Senior FullStack Engineer</text>
-<text x="932" y="482" text-anchor="end" font-size="13" fill="#59636e">May 2019 – Feb 2021</text>
-<text x="206" y="506" font-size="15" font-weight="600" fill="#bf8700">Einfochips (Creative EC)</text>
-<text x="206" y="532" font-size="15" fill="#1f2328">IoT platform for 1M smart water meters with 25% faster API response times</text>
+<text x="124" y="434" text-anchor="end" font-size="20" font-weight="800" fill="#59636e">2019</text>
+<circle cx="150" cy="428" r="7" fill="#ffffff" stroke="#bf8700" stroke-width="3"/>
+<rect x="186" y="404" width="766" height="118" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="206" y="434" font-size="17" font-weight="700" fill="#1f2328">Senior FullStack Engineer</text>
+<text x="932" y="434" text-anchor="end" font-size="13" fill="#59636e">May 2019 – Feb 2021</text>
+<text x="206" y="458" font-size="15" font-weight="600" fill="#bf8700">Einfochips (Creative EC)</text>
+<text x="206" y="484" font-size="15" fill="#1f2328">1M-device IoT platform: 25% faster APIs through performance tuning and Spark</text><text x="206" y="506" font-size="15" fill="#1f2328">aggregation</text>
 </g>
 <g class="m" style="animation-delay:1.45s">
-<text x="124" y="600" text-anchor="end" font-size="20" font-weight="800" fill="#59636e">2018</text>
-<circle cx="150" cy="594" r="7" fill="#ffffff" stroke="#bf8700" stroke-width="3"/>
-<rect x="186" y="570" width="766" height="96" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
-<text x="206" y="600" font-size="17" font-weight="700" fill="#1f2328">Senior Cloud/Backend Engineer</text>
-<text x="932" y="600" text-anchor="end" font-size="13" fill="#59636e">Mar 2018 – Apr 2019</text>
-<text x="206" y="624" font-size="15" font-weight="600" fill="#bf8700">Einfochips</text>
-<text x="206" y="650" font-size="15" fill="#1f2328">Snapbricks Gateway Framework: device management and firmware updates at scale</text>
+<text x="124" y="574" text-anchor="end" font-size="20" font-weight="800" fill="#59636e">2018</text>
+<circle cx="150" cy="568" r="7" fill="#ffffff" stroke="#bf8700" stroke-width="3"/>
+<rect x="186" y="544" width="766" height="96" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="206" y="574" font-size="17" font-weight="700" fill="#1f2328">Senior Cloud/Backend Engineer</text>
+<text x="932" y="574" text-anchor="end" font-size="13" fill="#59636e">Mar 2018 – Apr 2019</text>
+<text x="206" y="598" font-size="15" font-weight="600" fill="#bf8700">Einfochips</text>
+<text x="206" y="624" font-size="15" fill="#1f2328">Snapbricks: Vue.js SPA with device discovery, firmware updates, and stream processing</text>
 </g>
 <g class="m" style="animation-delay:1.80s">
-<text x="124" y="718" text-anchor="end" font-size="20" font-weight="800" fill="#59636e">2015</text>
-<circle cx="150" cy="712" r="7" fill="#ffffff" stroke="#bf8700" stroke-width="3"/>
-<rect x="186" y="688" width="766" height="96" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
-<text x="206" y="718" font-size="17" font-weight="700" fill="#1f2328">Senior Application Engineer</text>
-<text x="932" y="718" text-anchor="end" font-size="13" fill="#59636e">Mar 2015 – Feb 2018</text>
-<text x="206" y="742" font-size="15" font-weight="600" fill="#bf8700">Einfochips (Cisco)</text>
-<text x="206" y="768" font-size="15" fill="#1f2328">Video Management System: RTSP streaming and cross-browser camera control</text>
+<text x="124" y="692" text-anchor="end" font-size="20" font-weight="800" fill="#59636e">2015</text>
+<circle cx="150" cy="686" r="7" fill="#ffffff" stroke="#bf8700" stroke-width="3"/>
+<rect x="186" y="662" width="766" height="118" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="206" y="692" font-size="17" font-weight="700" fill="#1f2328">Senior Application Engineer</text>
+<text x="932" y="692" text-anchor="end" font-size="13" fill="#59636e">Mar 2015 – Feb 2018</text>
+<text x="206" y="716" font-size="15" font-weight="600" fill="#bf8700">Einfochips (Cisco)</text>
+<text x="206" y="742" font-size="15" fill="#1f2328">Video Management System: RTSP streaming with H.264/MJPEG and WebSocket cross-browser</text><text x="206" y="764" font-size="15" fill="#1f2328">player</text>
 </g>
 <g class="m" style="animation-delay:2.15s">
-<text x="124" y="836" text-anchor="end" font-size="20" font-weight="800" fill="#59636e">2012</text>
-<circle cx="150" cy="830" r="7" fill="#ffffff" stroke="#bf8700" stroke-width="3"/>
-<rect x="186" y="806" width="766" height="96" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
-<text x="206" y="836" font-size="17" font-weight="700" fill="#1f2328">Senior Application Engineer</text>
-<text x="932" y="836" text-anchor="end" font-size="13" fill="#59636e">Sep 2012 – Jan 2015</text>
-<text x="206" y="860" font-size="15" font-weight="600" fill="#bf8700">Einfochips (Robert Bosch)</text>
-<text x="206" y="886" font-size="15" fill="#1f2328">Secure building panels: 24/7 multithreaded server with 90%+ test coverage</text>
+<text x="124" y="832" text-anchor="end" font-size="20" font-weight="800" fill="#59636e">2012</text>
+<circle cx="150" cy="826" r="7" fill="#ffffff" stroke="#bf8700" stroke-width="3"/>
+<rect x="186" y="802" width="766" height="96" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="206" y="832" font-size="17" font-weight="700" fill="#1f2328">Senior Application Engineer</text>
+<text x="932" y="832" text-anchor="end" font-size="13" fill="#59636e">Sep 2012 – Jan 2015</text>
+<text x="206" y="856" font-size="15" font-weight="600" fill="#bf8700">Einfochips (Robert Bosch)</text>
+<text x="206" y="882" font-size="15" fill="#1f2328">Secure building panels: 24/7 multithreaded server with 90%+ test coverage</text>
 </g>
 <g class="m" style="animation-delay:2.50s">
-<text x="124" y="954" text-anchor="end" font-size="20" font-weight="800" fill="#59636e"></text>
-<circle cx="150" cy="948" r="7" fill="#ffffff" stroke="#bf8700" stroke-width="3"/>
-<rect x="186" y="924" width="766" height="74" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
-<text x="206" y="954" font-size="17" font-weight="700" fill="#1f2328">Bachelor of Engineering in Computer Engineering</text>
-<text x="932" y="954" text-anchor="end" font-size="13" fill="#59636e"></text>
-<text x="206" y="978" font-size="15" font-weight="600" fill="#bf8700">Gujarat University</text>
+<text x="124" y="950" text-anchor="end" font-size="20" font-weight="800" fill="#59636e"></text>
+<circle cx="150" cy="944" r="7" fill="#ffffff" stroke="#bf8700" stroke-width="3"/>
+<rect x="186" y="920" width="766" height="74" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="206" y="950" font-size="17" font-weight="700" fill="#1f2328">Bachelor of Engineering in Computer Engineering</text>
+<text x="932" y="950" text-anchor="end" font-size="13" fill="#59636e"></text>
+<text x="206" y="974" font-size="15" font-weight="600" fill="#bf8700">Gujarat University</text>
 
 </g>
 </svg>
