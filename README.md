@@ -5,31 +5,31 @@
 
 ## The story so far
 
-Over **14 years**, I've grown from building real-time video systems to architecting cloud platforms that handle millions of connected devices. Early work on RTSP streaming and camera management taught me the fundamentals of low-level protocol handling and cross-platform integration. That foundation evolved into designing large-scale IoT ingestion pipelines—I architected a **1 million-device** smart water meter platform using Azure DPS, IoT Hub, Stream Analytics, and Spark, running **50+ performance tests** that improved API response times by **25%**.
+I've spent **14+ years** building connected systems that scale—from embedded firmware and Android HMI for smart appliances, through **1 million**-device IoT platforms on Azure, to enterprise generative AI serving **20K daily users**. My work has spanned device provisioning and cloud claiming, real-time telemetry ingestion and stream processing, and now agentic AI for log analysis and root-cause diagnosis.
 
-Today I focus on the intersection of cloud infrastructure, embedded systems, and AI. I'm developing an agentic AI log-analysis and root-cause-analysis system using LLMs, RAG, LangGraph, and vector databases for smart appliances. I delivered ArrowGPT, an enterprise generative AI application on Azure OpenAI serving **20K daily users** with citation-backed responses and **35% performance improvement**. My work spans Android HMI development for connected cooking appliances, device provisioning and claiming workflows, and secure REST APIs across multiple cloud platforms.
+Today I focus on the intersection of IoT, cloud architecture, and AI. I design systems that handle massive scale—provisioning, claiming, OTA updates, and factory reset workflows across appliance fleets—while also building secure, performant APIs and RAG-based applications that ground AI responses in enterprise data. I'm equally comfortable debugging device-to-cloud integration issues, architecting microservices on Kubernetes, or implementing vector search and prompt engineering for LLMs.
 
 ## Milestone work
 
 | Initiative | Scope | Outcome |
-|-----------|-------|---------|
-| Agentic AI log analysis | Smart appliance diagnostics | LLM-powered root-cause analysis with sequence analysis and vector search |
-| ArrowGPT | Enterprise generative AI | **20K daily users**, **35% faster** responses, RAG-grounded answers with citations |
-| Smart water meter platform | IoT ingestion at scale | **1M devices**, **25% faster** APIs, Spark-based hourly/daily/weekly/monthly aggregation |
-| Snapbricks Gateway Framework | Device management & streaming | Vue.js SPA, device discovery, firmware updates, Wi-Fi & Bluetooth integration |
-| Video Management System | RTSP streaming & discovery | H.264/MJPEG codec support, WebSocket cross-browser player, Bonjour discovery |
-| Secure building panels | 24/7 device management | Multithreaded C#/.NET server, **90%+ code coverage**, continuous operation |
+|---|---|---|
+| ArrowGPT | Enterprise generative AI on Azure OpenAI | Served **20K daily users** with **35% faster** response times; RAG pipelines with Azure AI Search for citation-backed answers |
+| Smart Water Meter Platform | IoT ingestion for **~1M devices** | Provisioning, claiming, telemetry aggregation, and reporting; **25% faster** API response times after load testing and optimization |
+| Smart Cooking Appliance | Android HMI and device-cloud integration | Provisioning, Wi-Fi configuration, factory reset, state synchronization, and commercial laundry connectivity via AWS IoT Core |
+| Snapbricks Gateway Framework | Device discovery, management, firmware updates | Vue.js single-page application with real-time REST integration; Wi-Fi and Bluetooth device discovery |
+| Video Management System | RTSP streaming and camera management | H.264/MJPEG streaming player, PTZ joystick controls, cross-browser support via WebSocket and FFmpeg |
+| Secure Building Panels | Multithreaded server and device management | **24/7** operation; WPF Windows application with **90%+ code coverage** in unit tests |
 
 <details><summary>Behind ArrowGPT</summary>
 
-Designed and delivered ArrowGPT, an enterprise generative AI application on Azure OpenAI serving **20K active users** with average response time under **200 ms**. Implemented hybrid RAG pipelines with document chunking, embedding generation, and vector search via Azure AI Search to ground responses in enterprise documents with citations. Secured all APIs through Azure API Management, Microsoft Entra ID, Managed Identity, and Azure Key Vault. Deployed on Azure App Service and AKS with OAuth 2.0 and JWT authentication for **20K users**. Built ASP.NET Core REST APIs and reusable AngularJS UI components, achieving **35% performance improvement**.
+Designed and delivered a secure enterprise generative AI application on Azure OpenAI serving **20K active users**. Implemented RAG pipelines including document ingestion, chunking, embedding generation, and hybrid vector search with Azure AI Search to provide citation-backed, source-grounded responses. Built ASP.NET Core REST APIs with average response time under **200 ms**, achieving **35% performance improvement**. Secured the system with OAuth 2.0 and JWT authentication, deployed on Azure App Service and AKS with Microsoft Entra ID, Managed Identity, and Azure Key Vault. Exposed APIs via Azure API Management and developed reusable AngularJS UI components integrated with REST services.
 
 </details>
 
 ## Credentials
 
-- Bachelor of Engineering in Computer Engineering, Gujarat University
-- Azure AI Fundamentals (AI-900)
+- **Bachelor of Engineering** in Computer Engineering, Gujarat University
+- **Azure AI Fundamentals (AI-900)** certification
 
 ## What's next
 
@@ -43,5 +43,4 @@ Designed and delivered ArrowGPT, an enterprise generative AI application on Azur
 - [plugbox](https://github.com/bhavin2/plugbox) — A sandboxed WebAssembly plugin runtime for edge HTTP handlers on wasmtime, with a WIT host interface, deny-by-default capabilities, fuel, epoch and memory…
 - [agentguard](https://github.com/bhavin2/agentguard) — Capability-based permission engine for LLM agent tool calls, with YAML policies, argument constraints, taint tracking, human approvals, and a hash-chained…
 - [hybridkem](https://github.com/bhavin2/hybridkem) — ML-KEM (FIPS 203) implemented from the standard in Rust, with an X25519 hybrid KEM, X-Wing, and a Noise-style authenticated handshake; educational and not…
-- [hnswops](https://github.com/bhavin2/hnswops) — HNSW approximate-nearest-neighbor index written from scratch in Rust, with memory-mapped snapshots, online recall monitoring, and zero-downtime re-embedding…
 - [wasmlet](https://github.com/bhavin2/wasmlet) — A from-scratch WebAssembly 2.0 interpreter in safe Rust with a decoder, spec validator, compact IR, WASI preview1 subset and fuel metering.
