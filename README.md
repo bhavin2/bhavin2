@@ -5,24 +5,26 @@
 
 ## The story so far
 
-I've spent **14+ years** building connected systems that scale from embedded devices to cloud platforms. I started with Windows desktop applications and video streaming, then moved into IoT infrastructure—provisioning, claiming, and OTA workflows for smart appliances and water meters. I've deepened my work in cloud architecture, designing platforms that ingest telemetry from millions of devices, process streams in real time, and expose secure APIs to enterprise consumers.
+I've spent **14+ years** building connected systems that span device firmware, cloud platforms, and user interfaces. My early work on video streaming and building management taught me how to debug across layers—from codec selection to network packet analysis. That foundation led me into IoT at scale: I architected ingestion pipelines for **1 million** smart water meters on Azure, then moved into smart-appliance connectivity where I integrate Android HMI, provisioning, and device-to-cloud state synchronization.
 
-Today I focus on the intersection of IoT, cloud, and AI. I'm developing an agentic system that analyzes appliance logs using LLMs, RAG, and vector databases to surface root causes automatically. I've also shipped ArrowGPT, an enterprise generative AI application on Azure OpenAI that serves **20K daily users** with citation-backed answers. I'm drawn to problems where scale, reliability, and security matter—and where the right architecture makes the difference between a prototype and a production system.
+Today I focus on two frontiers: making appliance troubleshooting intelligent through agentic AI and LLMs, and building enterprise AI products that ground responses in real documents. I shipped ArrowGPT on Azure OpenAI with RAG pipelines serving **20K daily users**, and I'm now developing an AI system that analyzes appliance logs and supervisor states to pinpoint root causes automatically. I work across Kotlin, Python, TypeScript, and cloud platforms—and I'm comfortable moving between embedded concerns, REST API design, and frontend state management.
 
 ## Milestone work
 
 | Initiative | Scope | Outcome |
 |---|---|---|
-| Agentic AI log analysis | Appliance ecosystem troubleshooting | LLMs, RAG, LangGraph, and sequence analysis for automated root-cause detection |
-| ArrowGPT | Enterprise generative AI on Azure | **20K daily users**, **35% faster** responses, secure APIs via Azure API Management and AKS |
-| Smart water meter platform | IoT ingestion and analytics | **~1M devices**, real-time stream processing, hourly/daily/weekly/monthly aggregation |
-| Snapbricks Gateway Framework | Device management and cloud integration | Vue.js SPA, firmware updates, Wi-Fi/Bluetooth discovery, REST integration |
-| Video Management System | RTSP streaming and camera control | H.264/MJPEG player, WebSocket cross-browser support, PTZ joystick integration |
-| Secure building panels | 24/7 device management | Multithreaded C#/.NET server, **90%+ test coverage**, CI/CD automation |
+| ArrowGPT | Enterprise generative AI on Azure OpenAI | **20K daily users**, **35% faster** response times, citation-backed RAG answers |
+| Smart Water Meter Platform | IoT ingestion for ~**1M** devices | Azure DPS, Stream Analytics, Databricks; **25% faster** API responses after load testing |
+| Smart Cooking Appliance | Android HMI, provisioning, claiming, OTA | Device-to-cloud state sync, Wi-Fi config, factory reset, commercial laundry connectivity |
+| Snapbricks Gateway | IoT stream processing and device management | Vue.js SPA, firmware updates, Wi-Fi/Bluetooth discovery, REST integration |
+| Video Management System | RTSP streaming and camera discovery | H.264/MJPEG codecs, WebSocket player, PTZ controls, cross-browser support |
+| Secure Building Panels | Multithreaded server and device management | **90%+ code coverage**, 24/7 uptime, WPF Windows application |
 
 <details><summary>Behind ArrowGPT</summary>
 
-Designed and delivered a secure enterprise generative AI application on Azure OpenAI. Exposed REST APIs via Azure API Management and deployed on Azure App Service and AKS with Microsoft Entra ID, Managed Identity, and Azure Key Vault for authentication and secrets management. Implemented RAG pipelines including document ingestion, chunking, embedding generation, and hybrid vector search with Azure AI Search to provide citation-backed, source-grounded responses. Integrated LLMs and prompt engineering for context-aware answers. Developed ASP.NET Core REST APIs serving **20K daily users** with average response time under **200 ms**. Designed reusable AngularJS UI components and services integrated with REST APIs.
+I designed and delivered ArrowGPT as a secure, scalable enterprise AI application. The backend uses ASP.NET Core REST APIs deployed on Azure App Service and AKS with Microsoft Entra ID, Managed Identity, and Azure Key Vault for authentication and secrets. I exposed APIs through Azure API Management and implemented OAuth 2.0 and JWT for **20K active users**.
+
+The core innovation is the RAG pipeline: document ingestion with chunking, embedding generation via Azure OpenAI, and hybrid vector search with Azure AI Search. This grounds responses in enterprise documents and provides citations. I integrated LLMs with prompt engineering to deliver context-aware answers with **average response time under 200 ms**. The frontend uses AngularJS components and services bound to the REST APIs.
 
 </details>
 
@@ -45,3 +47,4 @@ Designed and delivered a secure enterprise generative AI application on Azure Op
 - [permitflow](https://github.com/bhavin2/permitflow) — A municipal permitting workflow where a declared statechart compiles to PostgreSQL constraints and a trigger, so illegal status transitions are rejected by the…
 - [syncboard](https://github.com/bhavin2/syncboard) — A local-first collaborative kanban app: offline edits queue in IndexedDB and sync via a WebSocket relay, with Yjs CRDTs resolving concurrent edits…
 - [gridboard](https://github.com/bhavin2/gridboard) — A real-time dispatch console for a grid operator that downsamples under backpressure and marks panels STALE instead of showing old data as live.
+- [planprice](https://github.com/bhavin2/planprice) — An offline Go CLI that prices Terraform plans and diffs cost between plans from a pinned AWS price snapshot, with PR-ready Markdown and CI cost gates.
