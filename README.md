@@ -5,24 +5,24 @@
 
 ## The story so far
 
-Over **14+ years**, I've grown from building real-time video systems to architecting cloud platforms serving millions of IoT devices. Early work on streaming video and building panels taught me the importance of reliability and performance; that foundation carried into **1 million** smart meter devices, where I designed end-to-end ingestion pipelines and reduced API response times by **25%**. Today I focus on the intersection of IoT, cloud scale, and AI—most recently developing an agentic log-analysis system using LLMs and RAG to automate root-cause detection for connected appliances, and delivering ArrowGPT, which serves **20K daily users** with **35% faster** performance through careful API design and infrastructure choices.
+I've spent **14+ years** building connected systems that scale from embedded devices to cloud platforms. I started with Windows desktop applications and video streaming, then moved into IoT infrastructure—provisioning, claiming, and OTA workflows for smart appliances and water meters. I've deepened my work in cloud architecture, designing platforms that ingest telemetry from millions of devices, process streams in real time, and expose secure APIs to enterprise consumers.
 
-I thrive on solving hard problems in device-to-cloud integration, data at scale, and now AI systems that reason over operational data. I'm drawn to work where architecture decisions have measurable impact: faster APIs, fewer dropped connections, smarter diagnostics.
+Today I focus on the intersection of IoT, cloud, and AI. I'm developing an agentic system that analyzes appliance logs using LLMs, RAG, and vector databases to surface root causes automatically. I've also shipped ArrowGPT, an enterprise generative AI application on Azure OpenAI that serves **20K daily users** with citation-backed answers. I'm drawn to problems where scale, reliability, and security matter—and where the right architecture makes the difference between a prototype and a production system.
 
 ## Milestone work
 
 | Initiative | Scope | Outcome |
 |---|---|---|
-| Smart Cooking Appliance | Android HMI, device provisioning, Wi-Fi config, AWS IoT Core, commercial laundry | Shipping product with factory reset, claiming workflows, and OTA support |
-| ArrowGPT | Enterprise AI on Azure OpenAI, **20K** daily users, RAG, API Management, AKS | **35%** performance gain; sub-**200 ms** response time; OAuth 2.0 & JWT for **20K** active users |
-| Smart Water Meter | **1M** devices, Azure IoT Hub, Stream Analytics, Databricks, Spark, Kafka | Hourly/daily/weekly/monthly aggregation; **25%** API speedup via load testing and optimization |
-| Snapbricks Gateway | IoT stream processing, device discovery, firmware updates, Vue.js SPA | Responsive UI with real-time data binding; high test coverage via Jasmine and Karma |
-| Video Management System | RTSP H.264/MJPEG streaming, WebSocket player, PTZ controls, Wireshark debugging | Cross-browser playback; ActiveX and JavaScript clients; camera discovery via Bonjour |
-| Secure Building Panels | Multithreaded C#/.NET server, client-server APIs, WPF management app | **90%+** unit test coverage; 24/7 availability; CI/CD via Azure DevOps and GitHub Actions |
+| Agentic AI log analysis | Appliance ecosystem troubleshooting | LLMs, RAG, LangGraph, and sequence analysis for automated root-cause detection |
+| ArrowGPT | Enterprise generative AI on Azure | **20K daily users**, **35% faster** responses, secure APIs via Azure API Management and AKS |
+| Smart water meter platform | IoT ingestion and analytics | **~1M devices**, real-time stream processing, hourly/daily/weekly/monthly aggregation |
+| Snapbricks Gateway Framework | Device management and cloud integration | Vue.js SPA, firmware updates, Wi-Fi/Bluetooth discovery, REST integration |
+| Video Management System | RTSP streaming and camera control | H.264/MJPEG player, WebSocket cross-browser support, PTZ joystick integration |
+| Secure building panels | 24/7 device management | Multithreaded C#/.NET server, **90%+ test coverage**, CI/CD automation |
 
 <details><summary>Behind ArrowGPT</summary>
 
-Designed and delivered a secure enterprise generative AI application on Azure OpenAI serving **20K daily users**. Implemented RAG pipelines with document ingestion, chunking, embedding generation, and hybrid vector search using Azure AI Search to ground responses in enterprise documents with citations. Built ASP.NET Core REST APIs exposed via Azure API Management with Microsoft Entra ID, Managed Identity, and Azure Key Vault for security. Deployed on Azure App Service and AKS. Achieved **35%** performance improvement and sub-**200 ms** average response time. Implemented OAuth 2.0 and JWT authentication for **20K** active users. Designed reusable AngularJS UI components and services integrated with REST APIs.
+Designed and delivered a secure enterprise generative AI application on Azure OpenAI. Exposed REST APIs via Azure API Management and deployed on Azure App Service and AKS with Microsoft Entra ID, Managed Identity, and Azure Key Vault for authentication and secrets management. Implemented RAG pipelines including document ingestion, chunking, embedding generation, and hybrid vector search with Azure AI Search to provide citation-backed, source-grounded responses. Integrated LLMs and prompt engineering for context-aware answers. Developed ASP.NET Core REST APIs serving **20K daily users** with average response time under **200 ms**. Designed reusable AngularJS UI components and services integrated with REST APIs.
 
 </details>
 
@@ -38,7 +38,10 @@ Designed and delivered a secure enterprise generative AI application on Azure Op
 ## Projects
 
 - [fwaudit](https://github.com/bhavin2/fwaudit) — Offline firmware image auditor for embedded Linux and IoT that extracts containers in memory under safety limits and reports hardcoded credentials, private…
-- [netcode-arena](https://github.com/bhavin2/netcode-arena) — Server-authoritative multiplayer netcode: a 2-player arena with client-side prediction, server reconciliation, and snapshot interpolation, tested under…
-- [lsmkv](https://github.com/bhavin2/lsmkv) — An LSM-tree key-value storage engine in Rust with a checksummed WAL and group commit, SSTables with bloom filters, leveled compaction, MVCC snapshots and crash…
-- [agentguard](https://github.com/bhavin2/agentguard) — Capability-based permission engine for LLM agent tool calls, with YAML policies, argument constraints, taint tracking, human approvals, and a hash-chained…
-- [hybridkem](https://github.com/bhavin2/hybridkem) — ML-KEM (FIPS 203) implemented from the standard in Rust, with an X25519 hybrid KEM, X-Wing, and a Noise-style authenticated handshake; educational and not…
+- [pickpath](https://github.com/bhavin2/pickpath) — An offline-first warehouse picking PWA where reconnect conflicts become supervisor exception tasks instead of silently overwritten picks.
+- [asofrag](https://github.com/bhavin2/asofrag) — A Python RAG tool for HR teams that answers handbook questions using the policy clauses in force on a specified date and validates citations.
+- [mcpgate](https://github.com/bhavin2/mcpgate) — A Python security gateway for the Model Context Protocol that fronts many MCP servers with OAuth bearer validation, per-client tool RBAC, rate limits, audit…
+- [falsehit](https://github.com/bhavin2/falsehit) — A FastAPI gateway for LLM teams that caches OpenAI-compatible chat calls with calibrated similarity thresholds, tenant isolation, and measured cost savings.
+- [permitflow](https://github.com/bhavin2/permitflow) — A municipal permitting workflow where a declared statechart compiles to PostgreSQL constraints and a trigger, so illegal status transitions are rejected by the…
+- [syncboard](https://github.com/bhavin2/syncboard) — A local-first collaborative kanban app: offline edits queue in IndexedDB and sync via a WebSocket relay, with Yjs CRDTs resolving concurrent edits…
+- [gridboard](https://github.com/bhavin2/gridboard) — A real-time dispatch console for a grid operator that downsamples under backpressure and marks panels STALE instead of showing old data as live.
